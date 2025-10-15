@@ -1,0 +1,151 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+            color: #000;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            color: #000;
+            font-size: 22px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .header h2 {
+            color: #000;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .date-info {
+            text-align: left;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .date-info p {
+            margin: 3px 0;
+        }
+
+        .notice {
+            background-color: #fff3cd;
+            border: 1px solid #ffc107;
+            padding: 10px;
+            margin-bottom: 20px;
+            font-size: 13px;
+            font-style: italic;
+        }
+
+        .student-info {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 20px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .info-item {
+            display: flex;
+            gap: 10px;
+        }
+
+        .grade-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            font-size: 13px;
+        }
+
+        .grade-table th {
+            background-color: #4472c4;
+            color: white;
+            padding: 10px 8px;
+            text-align: center;
+            font-weight: bold;
+            border: 1px solid #2d5aa6;
+        }
+
+        .grade-table td {
+            padding: 8px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        .grade-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .course-code {
+            font-weight: bold;
+            text-align: left !important;
+        }
+
+        .completed {
+            color: #28a745;
+            font-weight: bold;
+        }
+
+        .footer-notes {
+            margin-top: 20px;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .footer-notes p {
+            margin: 8px 0;
+        }
+
+        .disclaimer {
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 12px;
+        }
+
+        .print-btn {
+            background-color: #4472c4;
+            color: white;
+            padding: 10px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            margin: 20px auto;
+            display: block;
+        }
+
+        .print-btn:hover {
+            background-color: #2d5aa6;
+        }
+
+        @media print {
+            .print-btn {
+                display: none;
+            }
+            body {
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+            }
+        }
